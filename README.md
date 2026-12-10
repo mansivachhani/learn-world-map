@@ -1,6 +1,6 @@
-# Learn World Map
+# World Map Adventure
 
-An interactive, kid-friendly web app to learn countries, flags, and capitals using a 3D globe game experience.
+An interactive, kid-friendly web app to learn countries, flags, and capitals through a playful 3D globe experience.
 
 ## Live Demo
 
@@ -17,7 +17,7 @@ An interactive, kid-friendly web app to learn countries, flags, and capitals usi
   - Fun fact
 - Quiz Mode with flags-only multiple-choice options
 - World Tour mode for guided country discovery
-- Explored-country flag tracker with green check marks
+- Explored-country flag tracker with green check marks, shown after the first discovery
 - Light mode by default with a persistent dark mode toggle
 - Local progress persistence via `localStorage`
 - Responsive layout for desktop and mobile
@@ -37,7 +37,7 @@ python3 -m http.server 8000
 
 ## Project Structure
 
-- `index.html` - complete app (UI, styling, game logic, globe interactions)
+- `index.html` - complete app (UI, styling, game logic, theme toggle, and globe interactions)
 - `README.md` - project documentation
 
 ## How To Play
@@ -47,7 +47,7 @@ python3 -m http.server 8000
 3. Tap `Quiz Mode` and select the correct flag.
 4. Use `Repeat Hint` to hear/see the prompt again.
 5. Tap `World Tour` for guided discovery mode.
-6. Build your explored-country collection as you discover the map.
+6. Build your explored-country flag collection as you discover the map; it appears in the header after your first discovery.
 
 ## Notes
 
