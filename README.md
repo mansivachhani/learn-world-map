@@ -9,14 +9,16 @@ An interactive, kid-friendly web app to learn countries, flags, and capitals usi
 ## Features
 
 - Interactive 3D globe with real country polygons
+- 28 major countries across Europe, Asia, Africa, and the Americas
 - Clickable countries with highlighted borders
 - Country Explorer panel with:
   - Flag
   - Capital city
   - Fun fact
-- Flag Quiz mode (multiple-choice)
+- Quiz Mode with flags-only multiple-choice options
 - World Tour mode for guided country discovery
-- Score, streak, and passport stamp rewards
+- Explored-country flag tracker with green check marks
+- Light mode by default with a persistent dark mode toggle
 - Local progress persistence via `localStorage`
 - Responsive layout for desktop and mobile
 
@@ -42,10 +44,10 @@ python3 -m http.server 8000
 
 1. Rotate and zoom the globe.
 2. Tap a country to explore details in `Country Explorer`.
-3. Tap `Start Quiz` and select the correct flag.
+3. Tap `Quiz Mode` and select the correct flag.
 4. Use `Repeat Hint` to hear/see the prompt again.
 5. Tap `World Tour` for guided discovery mode.
-6. Earn score, streaks, and passport stamps.
+6. Build your explored-country collection as you discover the map.
 
 ## Notes
 
